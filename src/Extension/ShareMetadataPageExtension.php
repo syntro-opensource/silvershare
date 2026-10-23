@@ -153,7 +153,7 @@ class ShareMetadataPageExtension extends Extension
         if ($image && $image->ID != 0) {
             $tags['og:image'] = $this->createMetaTag('og:image', $image->getAbsoluteURL());
             $tags['og:image:width'] = $this->createMetaTag('og:image:width', $image->getWidth());
-            $tags['og:image:heigth'] = $this->createMetaTag('og:image:heigth', $image->getHeight());
+            $tags['og:image:height'] = $this->createMetaTag('og:image:height', $image->getHeight());
             $tags['og:image:alt'] = $this->createMetaTag('og:image:alt', $image->getTitle());
         }
         return $tags;
